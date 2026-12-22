@@ -1,59 +1,59 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Outfit } from "next/font/google";
 import { ScrollRevealProvider } from "@/components/ScrollRevealProvider";
-import { STRUCTURED_DATA } from "@/lib/constants";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { LOGO_SRC, SITE_URL, STRUCTURED_DATA } from "@/lib/constants";
 import "./globals.css";
 import "@/styles/sections.css";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
-  variable: "--serif",
+  variable: "--font-serif",
   display: "swap",
 });
 
 const outfit = Outfit({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-  variable: "--sans",
+  weight: ["200", "300", "400", "500", "600"],
+  variable: "--font-sans",
   display: "swap",
 });
 
+const TITLE = "Nineyard Consult | Pan-African Strategy & Market Entry Advisory";
+const DESCRIPTION =
+  "Pan-African strategy, market intelligence and business development. Nineyard Consult helps companies enter, compete and grow across Africa's most dynamic markets.";
+
 export const metadata: Metadata = {
-  title: "Nineyard Consult Group | Pan-African Strategy & Business Advisory",
-  description:
-    "Nineyard Consult is a boutique strategy and business development advisory firm catalyzing growth for African businesses. We specialize in go-to-market strategy, investment readiness, and sustainability implementation across 15+ African countries.",
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
   keywords: [
-    "Africa business advisory",
-    "go-to-market strategy Africa",
-    "investment readiness",
-    "clean energy Africa",
-    "FMCG consulting",
-    "supply chain Africa",
-    "pan-African advisory",
-    "market entry Africa",
-    "business development Kenya",
-    "route-to-market Africa",
+    "Africa business consulting",
+    "African market entry",
+    "pan-African strategy",
+    "Africa market research",
+    "Africa tender support",
+    "Nairobi consulting firm",
   ],
-  authors: [{ name: "Nineyard Consult Group Ltd" }],
+  authors: [{ name: "Nineyard Consult Group Limited" }],
   robots: { index: true, follow: true },
-  alternates: { canonical: "https://www.nineyardconsult.com/" },
+  alternates: { canonical: `${SITE_URL}/` },
   openGraph: {
     type: "website",
-    url: "https://www.nineyardconsult.com/",
-    title: "Nineyard Consult Group | Pan-African Strategy & Business Advisory",
-    description:
-      "Boutique strategy and business development advisory firm catalyzing growth for African businesses across 15+ countries. Connecting ideas, markets, and partnerships.",
-    siteName: "Nineyard Consult Group",
-    images: [{ url: "https://www.nineyardconsult.com/logo.jpg" }],
+    url: `${SITE_URL}/`,
+    title: TITLE,
+    description: DESCRIPTION,
+    siteName: "Nineyard Consult",
+    images: [{ url: `${SITE_URL}${LOGO_SRC}` }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nineyard Consult Group | Pan-African Strategy & Business Advisory",
-    description:
-      "Boutique strategy and business development advisory firm catalyzing growth for African businesses across 15+ countries.",
-    images: ["https://www.nineyardconsult.com/logo.jpg"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [`${SITE_URL}${LOGO_SRC}`],
   },
   other: {
     "geo.region": "KE",
@@ -61,23 +61,23 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  themeColor: "#0e1117",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${cormorant.variable} ${outfit.variable}`}>
-      <head>
+      <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(STRUCTURED_DATA),
-          }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
         />
-      </head>
-      <body>
-        <ScrollRevealProvider>{children}</ScrollRevealProvider>
+        <ScrollRevealProvider>
+          <Navbar />
+          <main>{children}</main>
+          <Footer />
+        </ScrollRevealProvider>
       </body>
     </html>
   );

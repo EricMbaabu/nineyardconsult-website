@@ -1,26 +1,15 @@
-import { SectionHead } from "@/components/ui/SectionHead";
 import { SECTORS } from "@/lib/constants";
+import { SectionHeader } from "@/components/ui/SectionHeader";
+import { SectorCard } from "@/components/ui/SectorCard";
 
 export function SectorsSection() {
   return (
-    <section className="sectors" id="sectors">
-      <div className="wrap">
-        <SectionHead
-          label="Sectors &amp; Industries"
-          title="Where We Create Impact"
-          description="We thrive in areas that demand blended commercial and impact-driven solutions, especially where scale meets complexity."
-          center
-        />
-        <div className="sec-grid">
-          {SECTORS.map((sector, i) => (
-            <div
-              key={sector.title}
-              className={`sec-card rv${i > 0 ? ` rv-d${i}` : ""}`}
-            >
-              <div className="sec-ico">{sector.icon}</div>
-              <h4>{sector.title}</h4>
-              <p>{sector.subtitle}</p>
-            </div>
+    <section className="section section-warm" id="sectors">
+      <div className="section-center">
+        <SectionHeader tag="Where We Operate" title="Sector Expertise" center />
+        <div className="sectors-grid">
+          {SECTORS.map((s, i) => (
+            <SectorCard key={s.slug} sector={s} delay={i % 3} />
           ))}
         </div>
       </div>

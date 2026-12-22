@@ -1,6 +1,8 @@
-export function AfricaMapDetailed() {
+export function AfricaMapDetailed({ className }: { className?: string }) {
   return (
     <svg
+      className={className}
+      aria-hidden="true"
       viewBox="0 0 500 550"
       fill="none"
       stroke="currentColor"

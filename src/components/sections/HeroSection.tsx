@@ -1,42 +1,35 @@
 import { AfricaMapOutline } from "@/components/svg/AfricaMapOutline";
-import { ArrowRightIcon } from "@/components/svg/ArrowRightIcon";
-import { HERO_STATS } from "@/lib/constants";
+import { AnimatedOrbs } from "@/components/svg/AnimatedOrbs";
+import { KentePattern } from "@/components/svg/KentePattern";
+import { GlowButton } from "@/components/ui/GlowButton";
 
 export function HeroSection() {
   return (
-    <section className="hero" id="home">
-      <div className="hero-bg" />
-      <div className="hero-tex" />
+    <section className="hero photo-bg">
+      <KentePattern />
+      <AnimatedOrbs />
       <AfricaMapOutline className="hero-africa" />
       <div className="hero-inner">
-        <div className="hero-label rv vis rv-d1">
-          <span className="dot" />
-          Boutique Advisory &middot; Pan-African Reach
-        </div>
-        <h1 className="rv vis rv-d2">
-          We don&apos;t just build strategies &mdash; we{" "}
-          <em>open up Africa</em> for&nbsp;you.
+        <span className="hero-tag">
+          <span className="dot" aria-hidden="true" />
+          Nairobi &middot; Pan-African
+        </span>
+        <h1>
+          Africa&apos;s Growth.
+          <br />
+          <span className="gradient-text">Your Competitive Edge.</span>
         </h1>
-        <p className="hero-sub rv vis rv-d3">
-          A boutique strategy and business development advisory firm, catalyzing
-          growth for African businesses and sustainable innovations &mdash;
-          bridging the gap between ideas and scalable impact.
+        <p className="hero-sub">
+          Pan-African strategy, market intelligence and business development. We help companies enter,
+          compete and grow across Africa&apos;s most dynamic markets.
         </p>
-        <div className="hero-ctas rv vis rv-d4">
-          <a href="#services" className="btn-brand">
-            What We Do <ArrowRightIcon />
-          </a>
-          <a href="#contact" className="btn-ghost">
-            Get In Touch
-          </a>
-        </div>
-        <div className="hero-stat-row rv vis rv-d5">
-          {HERO_STATS.map((stat) => (
-            <div className="hero-stat" key={stat.label}>
-              <h4>{stat.value}</h4>
-              <p>{stat.label}</p>
-            </div>
-          ))}
+        <div className="hero-ctas">
+          <GlowButton href="/services" arrow>
+            Explore Our Services
+          </GlowButton>
+          <GlowButton href="/contact" variant="outline">
+            Brief Our Team
+          </GlowButton>
         </div>
       </div>
     </section>

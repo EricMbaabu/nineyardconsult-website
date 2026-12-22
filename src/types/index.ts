@@ -1,7 +1,20 @@
+export interface MegaMenuServiceItem {
+  number: string;
+  label: string;
+  href: string;
+  color: string;
+  description: string;
+}
+
+export interface MegaMenuSectorItem {
+  label: string;
+  href: string;
+}
+
 export interface NavLink {
   label: string;
   href: string;
-  sectionId: string;
+  megaMenu?: "services" | "sectors";
 }
 
 export interface HeroStat {
@@ -9,26 +22,56 @@ export interface HeroStat {
   label: string;
 }
 
-export interface Pillar {
-  icon: string;
+export interface SubActivity {
   title: string;
   description: string;
-  items: string[];
+}
+
+export interface EngagementModel {
+  title: string;
+  description: string;
+}
+
+export interface ServicePillar {
+  number: string;
+  title: string;
+  slug: string;
+  color: string;
+  image: string;
+  tagline: string;
+  description: string;
+  overview: string[];
+  subActivities: SubActivity[];
+  audiences: string[];
+  engagementModels: EngagementModel[];
+  relatedSectors: string[];
+  metaDescription: string;
+  keywords: string[];
+}
+
+export interface SectorHighlight {
+  title: string;
+  description: string;
 }
 
 export interface Sector {
-  icon: string;
   title: string;
-  subtitle: string;
+  slug: string;
+  image: string;
+  description: string;
+  context: string[];
+  pillars: string[];
+  highlights: SectorHighlight[];
+  insightCategories: string[];
 }
 
-export interface PanAfricanFeature {
-  icon: string;
+export interface Feature {
   title: string;
   description: string;
 }
 
-export interface DriveValue {
+export interface Value {
+  icon: string;
   title: string;
   description: string;
 }

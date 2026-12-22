@@ -2,6 +2,7 @@ export function AfricaMapOutline({ className }: { className?: string }) {
   return (
     <svg
       className={className}
+      aria-hidden="true"
       viewBox="0 0 500 600"
       fill="currentColor"
       style={{ color: "var(--brand)" }}

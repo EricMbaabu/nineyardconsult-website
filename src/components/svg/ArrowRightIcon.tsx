@@ -1,6 +1,6 @@
 export function ArrowRightIcon() {
   return (
-    <svg
+    <svg aria-hidden="true"
       width="16"
       height="16"
       fill="none"
