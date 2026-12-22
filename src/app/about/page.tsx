@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import fs from "node:fs";
+import path from "node:path";
 import Image from "next/image";
 import { pageMetadata } from "@/lib/metadata";
 import { APPROACH_STEPS, CONTACT_INFO, FOUNDER, LOGO_SRC, VALUES } from "@/lib/constants";
@@ -6,6 +8,10 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { CTABand } from "@/components/sections/CTABand";
 import { MudclothPattern } from "@/components/svg/MudclothPattern";
+
+/** Founder portrait. Drop the file at public/images/team/eric-kinoti.jpg; the logo shows until it exists. */
+const FOUNDER_PHOTO = "/images/team/eric-kinoti.jpg";
+const hasFounderPhoto = fs.existsSync(path.join(process.cwd(), "public", FOUNDER_PHOTO));
 
 export const metadata: Metadata = pageMetadata({
   title: "About",
@@ -57,9 +63,21 @@ export default function AboutPage() {
       {/* Founder */}
       <section className="section section-warm">
         <div className="section-center founder-grid">
-          <div className="founder-visual rv">
-            <MudclothPattern opacity={0.1} />
-            <Image src={LOGO_SRC} alt="Nineyard Consult" width={600} height={200} className="founder-logo" />
+          <div className={`founder-visual rv${hasFounderPhoto ? " has-photo" : ""}`}>
+            {hasFounderPhoto ? (
+              <Image
+                src={FOUNDER_PHOTO}
+                alt={`${FOUNDER.name}, ${FOUNDER.role}`}
+                width={800}
+                height={1000}
+                className="founder-photo"
+              />
+            ) : (
+              <>
+                <MudclothPattern opacity={0.1} />
+                <Image src={LOGO_SRC} alt="Nineyard Consult" width={600} height={200} className="founder-logo" />
+              </>
+            )}
           </div>
           <div className="rv rv-d1">
             <span className="section-tag">Leadership</span>
