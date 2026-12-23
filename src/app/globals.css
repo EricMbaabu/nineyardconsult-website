@@ -264,3 +264,15 @@ main { display: block; }
   color: var(--color-muted); font-size: 0.95rem; line-height: 1.7;
   max-width: 720px;
 }
+
+/* ── Inline cross-links ─────────────────────────────────────────── */
+.inline-link {
+  color: var(--accent, #e8611a);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent, #e8611a) 40%, transparent);
+  text-underline-offset: 2px;
+  transition: text-decoration-color 0.2s;
+}
+.inline-link:hover {
+  text-decoration-color: var(--accent, #e8611a);
+}

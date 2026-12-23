@@ -11,6 +11,7 @@ import { InsightCard } from "@/components/ui/InsightCard";
 import { SectorCard } from "@/components/ui/SectorCard";
 import { CTABand } from "@/components/sections/CTABand";
 import { FAQSection } from "@/components/ui/FAQSection";
+import { RichText } from "@/components/ui/RichText";
 import { faqSchema } from "@/lib/constants";
 
 type Params = { slug: string };
@@ -58,7 +59,7 @@ export default async function SectorPage({ params }: { params: Promise<Params> }
           </div>
           <div className="prose rv rv-d1">
             {sector.context.map((p) => (
-              <p key={p.slice(0, 32)}>{p}</p>
+              <RichText key={p.slice(0, 32)}>{p}</RichText>
             ))}
           </div>
         </div>

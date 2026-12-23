@@ -6,6 +6,7 @@ import { GlowButton } from "@/components/ui/GlowButton";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { CTABand } from "@/components/sections/CTABand";
 import { FAQSection } from "@/components/ui/FAQSection";
+import { RichText } from "@/components/ui/RichText";
 import { faqSchema } from "@/lib/constants";
 import { MudclothPattern } from "@/components/svg/MudclothPattern";
 
@@ -40,7 +41,7 @@ export function ServicePageTemplate({ slug }: { slug: string }) {
           </div>
           <div className="prose rv rv-d1">
             {pillar.overview.map((p) => (
-              <p key={p.slice(0, 32)}>{p}</p>
+              <RichText key={p.slice(0, 32)}>{p}</RichText>
             ))}
           </div>
         </div>

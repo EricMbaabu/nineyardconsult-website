@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { FAQ } from "@/types";
+import { RichText } from "@/components/ui/RichText";
 
 export function FAQSection({ faqs, accent }: { faqs: FAQ[]; accent?: string }) {
   const [open, setOpen] = useState<number | null>(null);
