@@ -55,6 +55,9 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     images: [`${SITE_URL}${LOGO_SRC}`],
   },
+  verification: {
+    google: "vfMui2gQK_2s_R2TUOvDkuZuU55asFPcIhO4c-d3vIM",
+  },
   other: {
     "geo.region": "KE",
     "geo.placename": "Nairobi",
