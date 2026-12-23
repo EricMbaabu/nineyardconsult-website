@@ -239,3 +239,28 @@ main { display: block; }
 @media (max-width: 480px) {
   .section { padding: 64px 16px; }
 }
+
+/* FAQ Accordion */
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid rgba(255,255,255,0.08); }
+.faq-trigger {
+  display: flex; justify-content: space-between; align-items: center;
+  width: 100%; padding: 1.25rem 0; background: none; border: none;
+  color: var(--color-text); font-size: 1.05rem; font-family: var(--font-sans);
+  font-weight: 500; text-align: left; cursor: pointer; gap: 1rem;
+  transition: color 0.2s;
+}
+.faq-trigger:hover { color: var(--color-orange); }
+.faq-open .faq-trigger { color: var(--accent, var(--color-orange)); }
+.faq-icon {
+  flex-shrink: 0; width: 28px; height: 28px; display: flex;
+  align-items: center; justify-content: center; border-radius: 50%;
+  background: rgba(255,255,255,0.05); font-size: 1.2rem;
+  transition: background 0.2s;
+}
+.faq-open .faq-icon { background: var(--accent, var(--color-orange)); color: #fff; }
+.faq-answer { padding: 0 0 1.25rem 0; }
+.faq-answer p {
+  color: var(--color-muted); font-size: 0.95rem; line-height: 1.7;
+  max-width: 720px;
+}

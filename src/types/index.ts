@@ -22,6 +22,11 @@ export interface HeroStat {
   label: string;
 }
 
+export interface FAQ {
+  question: string;
+  answer: string;
+}
+
 export interface SubActivity {
   title: string;
   description: string;
@@ -45,6 +50,7 @@ export interface ServicePillar {
   audiences: string[];
   engagementModels: EngagementModel[];
   relatedSectors: string[];
+  faqs: FAQ[];
   metaDescription: string;
   keywords: string[];
 }
@@ -62,6 +68,7 @@ export interface Sector {
   context: string[];
   pillars: string[];
   highlights: SectorHighlight[];
+  faqs: FAQ[];
   insightCategories: string[];
 }
 

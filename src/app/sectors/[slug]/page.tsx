@@ -10,6 +10,8 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { InsightCard } from "@/components/ui/InsightCard";
 import { SectorCard } from "@/components/ui/SectorCard";
 import { CTABand } from "@/components/sections/CTABand";
+import { FAQSection } from "@/components/ui/FAQSection";
+import { faqSchema } from "@/lib/constants";
 
 type Params = { slug: string };
 
@@ -125,6 +127,17 @@ export default async function SectorPage({ params }: { params: Promise<Params> }
           </div>
         </div>
       </section>
+
+      {/* FAQ */}
+      {sector.faqs.length > 0 && (
+        <>
+          <FAQSection faqs={sector.faqs} />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(sector.faqs)) }}
+          />
+        </>
+      )}
 
       <CTABand title={`Growing in ${sector.title}?`} />
     </>

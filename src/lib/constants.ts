@@ -48,9 +48,11 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     description:
       "End-to-end support for companies entering African markets — from partner identification to pricing strategy and regulatory navigation.",
     overview: [
-      "Africa rewards companies that arrive prepared. Each market has its own regulatory regime, trade structure, consumer expectations and competitive set — and the cost of getting the entry model wrong is measured in years, not months.",
-      "Our Market Entry Advisory practice gives you the on-the-ground intelligence and relationships needed to make confident decisions. We identify and vet partners, map the regulatory path, design pricing and channel strategies grounded in local purchasing power, and adapt your proposition to the market.",
-      "Whether you are testing a single market or building a multi-country rollout, we work alongside your team from first assessment through to the first shipment on the shelf.",
+      "Africa rewards companies that arrive prepared. Each market has its own regulatory regime, trade structure, consumer expectations and competitive set — and the cost of getting the entry model wrong is measured in years, not months. A product that succeeds in India, Europe or the Middle East may need a fundamentally different go-to-market model in Nairobi, Lagos or Johannesburg.",
+      "Our Market Entry Advisory practice gives you the on-the-ground intelligence and relationships needed to make confident decisions. We identify and vet distribution partners, map the regulatory and compliance pathway, design pricing and channel strategies grounded in local purchasing power, and adapt your product proposition for the market. Every recommendation is backed by fieldwork — store visits, distributor meetings, regulator consultations — not desk research alone.",
+      "Market entry in Africa is not a single event. It is a sequence of decisions — which country first, which channel, which partner, what price architecture — each of which shapes the next. We help clients think through that sequence before committing capital, so the rollout builds momentum rather than consuming it.",
+      "We work across consumer goods, renewable energy, healthcare, construction materials and technology sectors, drawing on first-hand experience of distributor economics, import logistics and retail shelf dynamics across East, Southern and West Africa.",
+      "Whether you are testing a single market or building a multi-country rollout, we work alongside your team from first assessment through to the first shipment on the shelf — and stay involved to make sure the early months deliver the traction your business case requires.",
     ],
     subActivities: [
       { title: "Partner & Distributor Identification and Vetting", description: "Identify, screen and shortlist in-market partners, distributors and agents with verified track records." },
@@ -74,6 +76,12 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       { title: "Advisory Hours", description: "Flexible, hourly access to our team for specific questions or partner introductions." },
     ],
     relatedSectors: ["retail", "energy", "healthcare", "digital"],
+    faqs: [
+      { question: "How long does a typical African market entry take?", answer: "A focused single-market entry typically takes 3 to 6 months from initial assessment to first shipment. This includes market research, partner identification and vetting, regulatory mapping and commercial negotiations. Multi-country rollouts are phased over 12 to 18 months." },
+      { question: "Which African markets should we enter first?", answer: "The right entry market depends on your product category, pricing, competitive landscape and strategic goals. We evaluate factors including market size, regulatory complexity, distribution infrastructure and competitive intensity to recommend the sequencing that maximises your chances of early traction." },
+      { question: "Do we need a local entity to sell in African markets?", answer: "Not necessarily. Many companies enter through distribution partnerships, agency agreements or representative offices before committing to a local entity. We help you choose the right legal and commercial structure for your stage of market development." },
+      { question: "What does a market entry engagement cost?", answer: "Our market entry engagements typically start from USD 3,500 for a focused market survey and insights package, scaling to USD 6,500 or more for comprehensive market entry support including partner identification, regulatory mapping and initial introductions." },
+    ],
     metaDescription:
       "Navigate new African markets with partner identification, pricing strategy, regulatory compliance and distribution channel design.",
     keywords: ["Africa market entry consulting", "African distribution partner", "Africa regulatory compliance"],
@@ -88,9 +96,11 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     description:
       "On-demand access to Africa-focused market data, sector expertise and practitioner insights through our curated expert network.",
     overview: [
-      "Reliable data on African markets is scarce, fragmented and often out of date. The most valuable insight sits with practitioners — the distributors, regulators, operators and executives who see the market every day.",
-      "Our Market Intelligence & Expert Advisory practice combines rigorous research with direct access to those practitioners. We run expert consultation calls, produce sector deep-dives and market sizing, map competitive landscapes, and support commercial due diligence for investors and acquirers.",
-      "Every engagement is built around your specific question, so you get decision-grade answers rather than generic reports.",
+      "Reliable data on African markets is scarce, fragmented and often out of date. Published reports rarely capture the nuances of pricing structures, distribution economics or regulatory enforcement that determine whether a business model will work. The most valuable insight sits with practitioners — the distributors, regulators, operators and executives who see the market every day.",
+      "Our Market Intelligence & Expert Advisory practice combines rigorous desk research with direct access to those practitioners. We run expert consultation calls through our proprietary network, produce sector deep-dives and market sizing, map competitive landscapes, and support commercial due diligence for investors and acquirers evaluating African opportunities.",
+      "We serve as Africa-focused experts for leading global expert networks, connecting institutional investors, strategy consultancies and multinational corporations with on-the-ground knowledge of consumer goods, renewable energy, infrastructure, healthcare and digital markets across the continent.",
+      "Our research methodology is designed for markets where official statistics are limited. We triangulate data from multiple sources — trade statistics, field surveys, retailer interviews, distributor economics and regulatory filings — to build a picture that is both rigorous and practical.",
+      "Every engagement is built around your specific question, so you get decision-grade answers rather than generic reports. Whether you need a 30-minute expert call or a six-week market study, we calibrate the depth of work to the decision you are making.",
     ],
     subActivities: [
       { title: "Expert Consultation Calls", description: "Connect clients with vetted African market practitioners for 30–60 minute paid consultations on specific questions." },
@@ -114,6 +124,12 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       { title: "Intelligence Retainer", description: "A standing monthly allocation of calls, briefings and regulatory tracking." },
     ],
     relatedSectors: ["energy", "healthcare", "retail", "digital"],
+    faqs: [
+      { question: "What is an expert consultation call?", answer: "An expert consultation is a structured call — typically 30 to 60 minutes — where an investor, strategy team or corporate decision-maker speaks directly with a practitioner who has first-hand knowledge of an African market, sector or company. We source, vet and brief the expert and facilitate the call." },
+      { question: "How is your market intelligence different from published reports?", answer: "Published reports provide useful baselines but rarely capture the operational realities — distributor margins, regulatory enforcement, competitive tactics — that determine whether a business model will work. Our intelligence combines desk research with primary fieldwork and practitioner interviews to deliver decision-grade insight." },
+      { question: "Can you support due diligence for investments?", answer: "Yes. We support commercial due diligence for investors evaluating African opportunities — covering market sizing, competitive landscape, customer validation, regulatory risk and management quality. Our work complements financial and legal due diligence with on-the-ground commercial insight." },
+      { question: "Which expert networks do you work with?", answer: "We serve as Africa-focused experts for leading global expert networks, connecting institutional investors and strategy consultancies with on-the-ground knowledge across consumer goods, energy, infrastructure, healthcare and digital sectors." },
+    ],
     metaDescription:
       "Africa market research, sector analysis and on-demand expert consultation calls with vetted African market practitioners.",
     keywords: ["Africa market research", "African expert network", "Africa sector analysis"],
@@ -128,9 +144,11 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     description:
       "Comprehensive tender response support — from opportunity identification through submission to post-award contract management.",
     overview: [
-      "UN agencies, multilateral development banks, governments and large corporates procure billions of dollars of goods and services in Africa every year. Winning that work requires more than a good product — it requires disciplined bid management, compliant submissions and the right local partners.",
-      "Our Bid Preparation & Procurement Support practice works across the full tender lifecycle. We track relevant opportunities, help you decide where to compete, write compelling technical and financial proposals, and assemble consortia and local subcontractors.",
-      "After award, we stay with you through contract negotiation and mobilisation so delivery starts on the right footing.",
+      "UN agencies, multilateral development banks, governments and large corporates procure billions of dollars of goods and services in Africa every year. Winning that work requires more than a good product — it requires disciplined bid management, compliant submissions, credible local partnerships and an intimate understanding of how evaluation committees score proposals.",
+      "Our Bid Preparation & Procurement Support practice works across the full tender lifecycle. We track relevant opportunities from UNHCR, UNICEF, ILO, FAO, IOM and national procurement agencies, help you decide which tenders are worth pursuing, write compelling technical and financial proposals, and assemble consortia and local subcontractors that strengthen your bid.",
+      "Many companies lose winnable tenders not because their solution is weak, but because they miss a compliance requirement, misjudge the pricing envelope or fail to demonstrate local capacity. We bring a systematic approach to bid compliance — checking every line of the terms of reference against your submission, flagging gaps before they become disqualification risks, and benchmarking your pricing against market rates.",
+      "We also support the other side of the table. Procuring organisations — NGOs, government agencies and corporate buyers — engage us to draft terms of reference, design evaluation criteria and run market-sounding exercises that attract the right suppliers.",
+      "After award, we stay with you through contract negotiation and mobilisation so delivery starts on the right footing. Our track record spans furniture, construction materials, solar energy systems, cold chain equipment, travel management and professional services procurements across Kenya, Uganda, Ethiopia, Somalia and beyond.",
     ],
     subActivities: [
       { title: "Tender Identification & Tracking", description: "Monitor UN, bilateral, government and private-sector procurement portals for relevant opportunities." },
@@ -154,6 +172,12 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       { title: "Success-Linked", description: "Reduced upfront fees combined with a success component on award, for selected opportunities." },
     ],
     relatedSectors: ["infrastructure", "energy", "healthcare"],
+    faqs: [
+      { question: "Which types of tenders do you support?", answer: "We support bids for UN agencies (UNHCR, UNICEF, ILO, FAO, IOM, UNODC), multilateral development banks, bilateral donors like GIZ and Enabel, government agencies and large corporate procurements. Our experience spans goods, works, services and consultancy tenders." },
+      { question: "Can you help us find tenders relevant to our business?", answer: "Yes. We track procurement portals across UN agencies, development organisations and government e-procurement systems. We filter opportunities by your sector, capability and geography, and provide a shortlist of tenders worth pursuing." },
+      { question: "Do you help with consortium building?", answer: "Absolutely. Many institutional tenders require or reward local partnerships. We identify and vet potential consortium members, facilitate partnership agreements and help structure joint ventures that strengthen the overall bid." },
+      { question: "What is your success rate on bids?", answer: "Our approach is selective — we focus on tenders where our clients have a genuine competitive advantage and the capacity to deliver. This disciplined approach means we compete on fewer bids but with a significantly higher win rate than industry averages." },
+    ],
     metaDescription:
       "Africa tender support, UN bid writing and multilateral procurement support — from opportunity tracking to post-award contract management.",
     keywords: ["Africa tender support", "UN bid writing", "multilateral procurement Africa"],
@@ -168,9 +192,11 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     description:
       "Specialist advisory for organisations procuring equipment, infrastructure and technical services — from specification to delivery.",
     overview: [
-      "Procuring technical equipment and services in Africa is complex. Specifications must be fit for local conditions, suppliers must be capable of delivering into the market, and prices must stand up to scrutiny from boards, auditors and funders.",
-      "Our Technical Procurement Advisory practice supports the buy side. We help organisations write sound terms of reference, map qualified suppliers and OEMs, benchmark market prices, and evaluate technical proposals objectively.",
-      "We also advise on logistics, inspection and process design — so procured goods arrive on time, to specification and at the right cost.",
+      "Procuring technical equipment and services in Africa is complex. Specifications must be fit for local conditions — voltage standards, climate resilience, spare-part availability — suppliers must be capable of delivering into the market, and prices must stand up to scrutiny from boards, auditors and funders.",
+      "Our Technical Procurement Advisory practice supports the buy side. We help organisations write sound terms of reference, map qualified suppliers and OEMs across Africa, Asia and Europe, benchmark market prices, and evaluate technical proposals objectively. Whether you are sourcing generators, cold rooms, solar panels, construction materials or medical devices, we bring sector-specific knowledge to the specification and selection process.",
+      "Many procurement failures happen before a purchase order is signed. Specifications that are too vague invite underperformance; specifications that are too narrow exclude capable suppliers. We work with your technical team to find the right balance — clear enough to protect quality, open enough to drive competition and value.",
+      "We also advise on logistics, inspection and process design — from factory-gate inspection protocols to last-mile delivery planning for remote sites. For large or multi-site procurements, we help structure framework agreements and call-off mechanisms that give you flexibility without losing cost control.",
+      "Our advisory extends to supplier financing instruments — letters of credit, insurance bonds and importation credit — that are often essential for cross-border procurement in African markets.",
     ],
     subActivities: [
       { title: "Terms of Reference Development & Review", description: "Draft and review technical specifications, scope of work documents and evaluation criteria for procurement processes." },
@@ -194,6 +220,12 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       { title: "Advisory Hours", description: "On-call access for price checks, supplier introductions and specification reviews." },
     ],
     relatedSectors: ["infrastructure", "energy", "healthcare"],
+    faqs: [
+      { question: "What types of equipment do you help procure?", answer: "We advise on procurement of solar energy systems, generators, cold chain equipment, construction materials, medical devices, water treatment systems, electrical supplies and other technical goods. Our advisory covers specification development, supplier mapping, price benchmarking and quality assurance." },
+      { question: "Do you work for the buyer or the supplier?", answer: "We primarily support the buy side — organisations that need to procure technical equipment and want independent advice on specifications, supplier qualification and pricing. We also help suppliers understand what buyers need and how to position their products competitively." },
+      { question: "Can you help with cross-border procurement logistics?", answer: "Yes. We advise on import procedures, duty and tax implications, shipping and clearing logistics, and factory-gate inspection protocols. For large procurements, we help design delivery schedules and acceptance testing procedures that protect the buyer." },
+      { question: "How do you benchmark pricing for African markets?", answer: "We collect pricing data from multiple qualified suppliers, adjust for logistics costs, duties and local market conditions, and present a benchmarked range that helps buyers evaluate whether a quoted price represents value for money." },
+    ],
     metaDescription:
       "Africa procurement advisory: terms of reference, supplier and OEM mapping, price benchmarking and technical evaluation support.",
     keywords: ["Africa procurement advisory", "equipment sourcing Africa", "OEM Africa"],
@@ -208,9 +240,11 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     description:
       "Boots-on-the-ground execution — representing your brand, activating channels and managing distributor performance across African markets.",
     overview: [
-      "Strategy only creates value when it is executed. Many international companies sign a distributor and then struggle to see what is really happening in the market — on the shelf, at the trade show, or in front of the regulator.",
-      "Our In-Market Execution & Representation practice is your team on the ground. We represent you at expos and industry events, run activations and merchandising programmes, monitor brand and pricing compliance, and hold distributors accountable to agreed targets.",
-      "For clients who want a permanent presence without setting up a local entity, we act as your African office on a retainer basis.",
+      "Strategy only creates value when it is executed. Many international companies sign a distributor and then struggle to see what is really happening in the market — on the shelf, at the trade show, or in front of the regulator. The gap between head-office expectations and market reality grows quietly until it shows up in disappointing sales.",
+      "Our In-Market Execution & Representation practice is your team on the ground. We represent you at expos and industry events across the continent, run trade activations and merchandising programmes, conduct product and pricing surveys, monitor brand and pricing compliance at retail, and hold distributors accountable to agreed targets with regular field reporting.",
+      "Trade shows and industry exhibitions are where African business relationships begin. We attend, represent and follow up on your behalf — from the Africa Energy Forum and Power & Energy Africa to FMCG trade fairs, construction expos and healthcare conferences — so your brand is visible in the markets where you want to grow.",
+      "Market activations go beyond the trade show floor. We plan and execute product sampling campaigns, retailer engagement drives, and distributor training sessions that build sell-through capability in the market. Every activation comes with structured reporting — photos, volumes, retailer feedback — so you can measure impact.",
+      "For clients who want a permanent presence without setting up a local entity, we act as your African office on a retainer basis — managing distributor relationships, tracking competitive moves, handling regulatory filings and providing the market intelligence that keeps head-office decisions grounded in reality.",
     ],
     subActivities: [
       { title: "Expo & Trade Show Representation", description: "Represent clients at African trade expos, industry conferences and buyer-seller events." },
@@ -234,6 +268,12 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       { title: "Field Audits", description: "Periodic market visits and brand-compliance reporting, priced per cycle." },
     ],
     relatedSectors: ["retail", "healthcare", "travel", "digital"],
+    faqs: [
+      { question: "Which trade shows and expos do you attend?", answer: "We attend and represent clients at major industry events across Africa including energy conferences, FMCG trade fairs, construction expos, healthcare exhibitions and tourism events. We select events based on your target market, sector and commercial objectives." },
+      { question: "Can you act as our permanent representative in Africa?", answer: "Yes. We offer retainer-based representation for companies that want an ongoing African presence without establishing a local entity. This includes distributor management, regulatory liaison, market monitoring and regular reporting to your head office." },
+      { question: "How do you measure the impact of market activations?", answer: "Every activation comes with structured reporting including photos, volumes moved, retailer feedback, consumer response data and competitive observations. We agree KPIs upfront and report against them so you can measure return on your in-market investment." },
+      { question: "What markets do you cover for in-market execution?", answer: "We execute across East Africa (Kenya, Uganda, Tanzania, Ethiopia, Rwanda), Southern Africa (Zambia, Mozambique, South Africa, Botswana) and are expanding our West African coverage. Our Nairobi base gives us strong reach across the Eastern Africa corridor." },
+    ],
     metaDescription:
       "Africa brand activation, trade show representation, distributor management and ongoing in-market representation.",
     keywords: ["Africa brand activation", "Africa trade show", "Africa market representation"],
@@ -265,6 +305,11 @@ export const SECTORS: Sector[] = [
       { title: "Clean cooking market assessment", description: "Sizing demand and mapping channels for clean cooking solutions in urban and peri-urban markets." },
       { title: "Renewable energy tender support", description: "Preparing technical and financial proposals for institutional solar and energy-storage procurements." },
     ],
+    faqs: [
+      { question: "Which renewable energy products have the best market potential in Africa?", answer: "Solar home systems, productive-use solar equipment, clean cooking solutions, battery storage and mini-grid components all have strong demand. The right product depends on your target segment — off-grid rural households, commercial and industrial users, or institutional buyers like UN agencies." },
+      { question: "How do I find a solar distributor in East Africa?", answer: "We maintain an active database of vetted distributors across Kenya, Uganda, Tanzania, Ethiopia and Rwanda. We assess each distributor's coverage, financial capacity, warehouse infrastructure and track record before making introductions." },
+      { question: "Are there grants available for clean energy companies entering Africa?", answer: "Yes. Organisations like AECF, EnDev, USAID Power Africa and the Global EbA Fund offer grants and concessional finance for clean energy market entry in Africa. We help companies identify and apply for relevant funding opportunities." },
+    ],
     insightCategories: ["Energy"],
   },
   {
@@ -283,6 +328,11 @@ export const SECTORS: Sector[] = [
       { title: "Equipment price benchmarking", description: "Benchmarking construction equipment and materials pricing to support value-for-money procurement." },
       { title: "Supplier mapping for water projects", description: "Profiling regional suppliers of pumps, pipes and treatment equipment for water-sector programmes." },
     ],
+    faqs: [
+      { question: "How do I find construction tenders in Africa?", answer: "We track procurement portals for UNHCR, government e-procurement systems and development finance institutions. We filter opportunities by your capability — whether you supply materials, provide construction services or manufacture equipment — and present a shortlist of relevant tenders." },
+      { question: "Do I need a local partner for infrastructure tenders?", answer: "Most institutional and government infrastructure tenders in Africa either require or strongly favour bidders with local partnerships. We help international firms identify and vet qualified local contractors, suppliers and subcontractors." },
+      { question: "What construction materials are in demand?", answer: "Cement, steel, geosynthetics, prefabricated shelters, modular buildings, roofing materials and water infrastructure components all see strong procurement volumes. Demand is driven by government housing programmes, humanitarian operations and private development." },
+    ],
     insightCategories: ["Construction", "Procurement"],
   },
   {
@@ -291,15 +341,21 @@ export const SECTORS: Sector[] = [
     image: "/images/sectors/retail-beauty-display.jpg",
     description: "Medical devices, pharmaceuticals, nutraceuticals and health tech.",
     context: [
-      "Rising incomes, a growing middle class and expanding health coverage are creating strong demand for pharmaceuticals, medical devices, consumer health products and digital health services across Africa.",
-      "The sector is also one of the most tightly regulated: product registration, import permits and distribution licensing vary widely by market and can take months to secure.",
-      "We help health companies navigate regulatory pathways, find capable distributors and pharmacy chains, and position their products for African consumers and institutional buyers.",
+      "Rising incomes, a growing middle class and expanding health coverage are creating strong demand for pharmaceuticals, medical devices, nutraceuticals, consumer health products and digital health services across Africa. Governments and development agencies are investing heavily in healthcare infrastructure, cold chain systems and essential medicines.",
+      "The sector is one of the most tightly regulated on the continent. Product registration, import permits, GMP certification and distribution licensing vary widely by market and can take months — sometimes years — to secure. A registration strategy that works in Kenya may be entirely wrong for Nigeria or South Africa.",
+      "Distribution is equally complex. Pharmacy chains, hospital procurement departments, government medical stores and community health programmes each have different buying processes, margin expectations and product requirements. Finding the right channel partner is critical.",
+      "We help pharmaceutical manufacturers, medical device companies, nutraceutical exporters and health-tech businesses navigate regulatory pathways, find capable distributors and pharmacy chains, and position their products for African consumers and institutional buyers — including UN agencies that procure health products at scale.",
     ],
     pillars: ["market-entry", "market-intelligence", "technical-procurement", "in-market-execution"],
     highlights: [
       { title: "Regulatory pathway mapping", description: "Mapping product registration requirements and timelines for health products across multiple markets." },
       { title: "Pharmacy channel strategy", description: "Assessing pharmacy chains and wholesalers as routes to market for consumer health brands." },
       { title: "Medical equipment sourcing", description: "Supporting institutional buyers with specification review and supplier identification for medical devices." },
+    ],
+    faqs: [
+      { question: "How long does product registration take in African markets?", answer: "Timelines vary significantly by market and product category. Kenya's Pharmacy and Poisons Board typically takes 3 to 12 months, while some West African markets can take longer. We map registration pathways and timelines for your specific product across target markets." },
+      { question: "Can you help with nutraceutical and supplement distribution?", answer: "Yes. We help nutraceutical and health supplement manufacturers identify distribution partners, navigate regulatory requirements and position their products for African consumers — both through pharmacy channels and modern retail." },
+      { question: "What healthcare procurement opportunities exist?", answer: "UN agencies, government medical stores and NGO health programmes procure pharmaceuticals, medical devices, diagnostic equipment and health commodities at scale. We help suppliers identify and win these procurement opportunities." },
     ],
     insightCategories: ["Healthcare", "Market Entry"],
   },
@@ -309,15 +365,21 @@ export const SECTORS: Sector[] = [
     image: "/images/sectors/supermarket-aisle.jpg",
     description: "Modern trade, general trade, e-commerce and consumer goods distribution.",
     context: [
-      "African retail is transforming. Modern trade chains are expanding, general trade still accounts for the majority of consumer spending, and e-commerce and social commerce are growing quickly from a small base.",
-      "Winning brands understand the full channel mix, price for local purchasing power and invest in visibility at the point of sale.",
-      "We help consumer goods companies design route-to-market strategies, select distributors, localise their offer and execute in-store.",
+      "African retail is transforming. Modern trade chains like Carrefour, Naivas and Shoprite are expanding, general trade and open markets still account for the majority of consumer spending, and e-commerce and social commerce are growing quickly from a small base. Each channel has its own economics, margin structures and consumer behaviour.",
+      "Winning brands understand the full channel mix. They price for local purchasing power with the right pack sizes, invest in visibility at the point of sale, and build distributor relationships that can service both modern trade planograms and general trade kiosks. Category management, trade promotion strategy and private-label positioning all matter.",
+      "Route-to-market design is where most market entries succeed or fail. The choice between exclusive and non-exclusive distribution, the balance between direct-to-retail and wholesale, and the economics of last-mile delivery in fragmented markets are decisions that shape years of performance.",
+      "We help consumer goods companies design route-to-market strategies grounded in local trade structure, select and manage distributors, localise their product and pricing for African consumers, and execute in-store with merchandising, shelf audits and trade activations.",
     ],
     pillars: ["market-entry", "market-intelligence", "in-market-execution"],
     highlights: [
       { title: "Route-to-market design", description: "Designing channel strategies that balance modern trade, general trade and e-commerce for consumer brands." },
       { title: "Shelf audits and price tracking", description: "Running store audits to track brand visibility, pricing compliance and competitor activity." },
       { title: "Localisation for regional brands", description: "Advising on pack sizes, pricing points and positioning for regional expansion." },
+    ],
+    faqs: [
+      { question: "How is African retail different from other markets?", answer: "African retail is characterised by a diverse channel mix — modern trade chains coexist with general trade, open markets, kiosks and rapidly growing e-commerce. Pack sizes, pricing points and distribution economics differ significantly from developed markets. Success requires a channel strategy designed for this reality." },
+      { question: "Should we go through a distributor or sell direct?", answer: "The right model depends on your product category, volume expectations and the specific market. Most FMCG brands start with distribution partnerships, while some categories benefit from direct-to-retail models. We help you evaluate the trade-offs and design the right route-to-market." },
+      { question: "Can you help with product pricing for African markets?", answer: "Yes. We analyse local purchasing power, competitive pricing, channel margins and retailer expectations to recommend pricing architectures — including pack-size strategies — that balance volume growth with profitability." },
     ],
     insightCategories: ["Retail", "Market Entry"],
   },
@@ -337,6 +399,11 @@ export const SECTORS: Sector[] = [
       { title: "Tourism market assessment", description: "Assessing demand and competitive dynamics for hospitality investments." },
       { title: "Trade show representation", description: "Representing travel and hospitality brands at African tourism and business events." },
     ],
+    faqs: [
+      { question: "What institutional travel management opportunities exist?", answer: "UN agencies, embassies, international NGOs and development organisations procure travel management services through competitive tenders. These long-term agreements provide stable, recurring revenue for qualified travel management companies." },
+      { question: "How can we represent our hospitality brand in Africa?", answer: "We attend and represent hospitality brands at African tourism events, facilitate introductions with local tour operators and corporate travel buyers, and provide ongoing market intelligence on hospitality demand trends." },
+      { question: "Is intra-African business travel growing?", answer: "Yes, significantly. The African Continental Free Trade Area, new air routes and growing cross-border investment are driving demand for corporate travel services across the continent. This creates opportunities for travel management companies with pan-African coverage." },
+    ],
     insightCategories: ["Travel", "Market Entry"],
   },
   {
@@ -354,6 +421,11 @@ export const SECTORS: Sector[] = [
       { title: "Expansion market prioritisation", description: "Ranking target markets for digital businesses by opportunity, regulation and competitive intensity." },
       { title: "Partnership sourcing", description: "Identifying distribution, payments and retail partners for platform businesses." },
       { title: "Expert calls for investors", description: "Connecting investors with operators and regulators to test digital business theses." },
+    ],
+    faqs: [
+      { question: "How do you help investors evaluate African digital businesses?", answer: "We provide commercial due diligence support including market sizing, competitive landscape analysis, regulatory risk assessment and management interviews. We also facilitate expert calls with operators, regulators and industry participants who can test investment theses." },
+      { question: "Can you help a digital business expand to new African markets?", answer: "Yes. We help digital businesses prioritise target markets, understand local regulatory and competitive dynamics, identify distribution and payment partners, and design go-to-market strategies adapted to each market's unique characteristics." },
+      { question: "What sectors are seeing the most digital innovation in Africa?", answer: "Fintech remains the largest segment, but agritech, health-tech, logistics technology, e-commerce and B2B ordering platforms are all growing rapidly. Social commerce — selling through WhatsApp and social media — is a particularly African phenomenon with significant scale." },
     ],
     insightCategories: ["Digital"],
   },

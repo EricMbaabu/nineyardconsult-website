@@ -5,6 +5,8 @@ import { PageHero } from "@/components/ui/PageHero";
 import { GlowButton } from "@/components/ui/GlowButton";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { CTABand } from "@/components/sections/CTABand";
+import { FAQSection } from "@/components/ui/FAQSection";
+import { faqSchema } from "@/lib/constants";
 import { MudclothPattern } from "@/components/svg/MudclothPattern";
 
 export function ServicePageTemplate({ slug }: { slug: string }) {
@@ -119,6 +121,17 @@ export function ServicePageTemplate({ slug }: { slug: string }) {
           </div>
         </div>
       </section>
+
+      {/* FAQ */}
+      {pillar.faqs.length > 0 && (
+        <>
+          <FAQSection faqs={pillar.faqs} accent={pillar.color} />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(pillar.faqs)) }}
+          />
+        </>
+      )}
 
       <CTABand
         title="Discuss Your Needs"
