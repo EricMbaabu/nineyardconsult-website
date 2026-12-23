@@ -6,12 +6,13 @@ interface PageHeroProps {
   title: React.ReactNode;
   description?: React.ReactNode;
   image?: string;
+  imageAlt?: string;
   accent?: string;
   children?: React.ReactNode;
 }
 
 /** Hero band used at the top of every inner page. */
-export function PageHero({ tag, title, description, image, accent, children }: PageHeroProps) {
+export function PageHero({ tag, title, description, image, imageAlt, accent, children }: PageHeroProps) {
   const style: Record<string, string> = {};
   if (accent) style["--accent"] = accent;
   if (image) {
@@ -21,6 +22,8 @@ export function PageHero({ tag, title, description, image, accent, children }: P
     <section
       className={`page-hero photo-bg${accent ? " has-accent" : ""}`}
       style={style as React.CSSProperties}
+      role={image ? "img" : undefined}
+      aria-label={image && imageAlt ? imageAlt : undefined}
     >
       <KentePattern />
       <AnimatedOrbs />

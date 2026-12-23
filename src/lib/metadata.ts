@@ -21,7 +21,7 @@ export function pageMetadata({
 }: PageMetaInput): Metadata {
   const fullTitle = `${title} | ${SITE_NAME}`;
   const url = `${SITE_URL}${path}`;
-  const ogImage = `${SITE_URL}${image || LOGO_SRC}`;
+  const ogImage = `${SITE_URL}${image || "/og-image.png"}`;
   return {
     title: fullTitle,
     description,

@@ -499,22 +499,131 @@ export const VALUES: Value[] = [
 
 export const STRUCTURED_DATA = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "LocalBusiness",
+  "@id": `${SITE_URL}/#organization`,
   name: "Nineyard Consult Group Limited",
+  alternateName: "Nineyard Consult",
   url: SITE_URL,
-  logo: `${SITE_URL}${LOGO_SRC}`,
+  logo: `${SITE_URL}/images/brand/nineyard-logo.png`,
+  image: `${SITE_URL}/og-image.png`,
   description:
     "Pan-African strategy, market intelligence and business development consultancy helping companies enter, compete and grow across Africa.",
+  priceRange: "$$",
   address: {
     "@type": "PostalAddress",
+    streetAddress: "Lower Kabete",
     addressLocality: "Nairobi",
+    addressRegion: "Nairobi",
     addressCountry: "KE",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: -1.2521,
+    longitude: 36.7322,
   },
   contactPoint: {
     "@type": "ContactPoint",
     email: CONTACT_INFO.email,
     telephone: "+254729297355",
     contactType: "sales",
+    areaServed: ["KE", "UG", "TZ", "ET", "RW", "ZM", "ZA", "NG", "GH"],
+    availableLanguage: ["English"],
+  },
+  founder: {
+    "@type": "Person",
+    name: "Eric Kinoti Mbaabu",
+    jobTitle: "Managing Partner",
+  },
+  foundingDate: "2019",
+  numberOfEmployees: {
+    "@type": "QuantitativeValue",
+    minValue: 2,
+    maxValue: 10,
   },
   sameAs: [CONTACT_INFO.linkedinUrl],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Consulting Services",
+    itemListElement: [
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Market Entry Advisory",
+          description: "End-to-end support for companies entering African markets.",
+          url: `${SITE_URL}/services/market-entry`,
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Procurement & Bid Preparation",
+          description: "Tender tracking, compliance review and proposal writing for institutional procurement.",
+          url: `${SITE_URL}/services/bid-procurement`,
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Technical Procurement Advisory",
+          description: "Supplier sourcing, OEM engagement and technical specification development.",
+          url: `${SITE_URL}/services/technical-procurement`,
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "In-Market Execution",
+          description: "On-the-ground delivery including trade shows, activations and field surveys.",
+          url: `${SITE_URL}/services/in-market-execution`,
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Digital & Data Solutions",
+          description: "Market intelligence, e-commerce strategy and data sourcing for African markets.",
+          url: `${SITE_URL}/services/market-intelligence`,
+        },
+      },
+    ],
+  },
 };
+
+/** Breadcrumb structured data for inner pages. */
+export function breadcrumbSchema(
+  items: Array<{ name: string; url: string }>
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  };
+}
+
+/** FAQ structured data for service pages. */
+export function faqSchema(
+  questions: Array<{ question: string; answer: string }>
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: questions.map((q) => ({
+      "@type": "Question",
+      name: q.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: q.answer,
+      },
+    })),
+  };
+}

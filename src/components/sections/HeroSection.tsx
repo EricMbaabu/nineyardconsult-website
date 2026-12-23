@@ -5,7 +5,7 @@ import { GlowButton } from "@/components/ui/GlowButton";
 
 export function HeroSection() {
   return (
-    <section className="hero photo-bg">
+    <section className="hero photo-bg" role="img" aria-label="Nairobi city skyline at night — Pan-African strategy consultancy">
       <KentePattern />
       <AnimatedOrbs />
       <AfricaMapOutline className="hero-africa" />

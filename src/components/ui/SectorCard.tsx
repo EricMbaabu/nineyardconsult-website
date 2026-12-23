@@ -9,6 +9,8 @@ export function SectorCard({ sector, delay = 0 }: { sector: Sector; delay?: numb
       style={{
         backgroundImage: `linear-gradient(to bottom, rgba(14,17,23,0) 0%, rgba(14,17,23,0.85) 100%), url('${sector.image}')`,
       }}
+      role="img"
+      aria-label={`${sector.title} — ${sector.description}`}
     >
       <div className="sector-card-content">
         <h3>{sector.title}</h3>
