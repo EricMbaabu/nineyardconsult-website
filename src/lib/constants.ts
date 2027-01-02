@@ -10,7 +10,7 @@ import type {
   ApproachStep,
 } from "@/types";
 
-export const SITE_URL = "https://www.nineyardconsult.com";
+export const SITE_URL = "https://nineyardconsult.com";
 export const SITE_NAME = "Nineyard Consult";
 export const LOGO_SRC = "/images/brand/logo.jpg";
 
